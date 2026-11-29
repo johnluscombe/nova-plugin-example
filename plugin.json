@@ -1,0 +1,1 @@
+{"apiVersion":1,"id":"example.sdk","name":"SDK example","main":"index.js","extensions":["sdkdemo"],"parameters":{"python":"auto"}}
